@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <radialGradient id="catBodyGradient" cx="0.5" cy="0.5" r="0.7">
+      <stop offset="0%" stop-color="#ff9500"/>
+      <stop offset="100%" stop-color="#ff7b00"/>
+    </radialGradient>
+    <radialGradient id="catBellyGradient" cx="0.5" cy="0.5" r="0.8">
+      <stop offset="0%" stop-color="#ffeecc"/>
+      <stop offset="100%" stop-color="#ffd699"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Cat body -->
+  <ellipse cx="100" cy="120" rx="45" ry="60" fill="url(#catBodyGradient)" stroke="#333" stroke-width="2"/>
+
+  <!-- Cat belly -->
+  <ellipse cx="100" cy="130" rx="25" ry="35" fill="url(#catBellyGradient)"/>
+
+  <!-- Cat head -->
+  <circle cx="100" cy="70" r="35" fill="url(#catBodyGradient)" stroke="#333" stroke-width="2"/>
+
+  <!-- Cat ears -->
+  <polygon points="75,45 85,25 95,45" fill="url(#catBodyGradient)" stroke="#333" stroke-width="2"/>
+  <polygon points="105,45 115,25 125,45" fill="url(#catBodyGradient)" stroke="#333" stroke-width="2"/>
+
+  <!-- Inner ears -->
+  <polygon points="78,42 85,30 92,42" fill="#ff66cc"/>
+  <polygon points="108,42 115,30 122,42" fill="#ff66cc"/>
+
+  <!-- Cat eyes -->
+  <ellipse cx="88" cy="65" rx="6" ry="8" fill="#000"/>
+  <ellipse cx="112" cy="65" rx="6" ry="8" fill="#000"/>
+
+  <!-- Eye highlights -->
+  <ellipse cx="90" cy="62" rx="2" ry="3" fill="#fff"/>
+  <ellipse cx="114" cy="62" rx="2" ry="3" fill="#fff"/>
+
+  <!-- Cat nose -->
+  <polygon points="100,75 95,82 105,82" fill="#ff1493"/>
+
+  <!-- Cat mouth -->
+  <path d="M 100 82 Q 92 88 85 85" stroke="#333" stroke-width="2" fill="none"/>
+  <path d="M 100 82 Q 108 88 115 85" stroke="#333" stroke-width="2" fill="none"/>
+
+  <!-- Cat whiskers -->
+  <line x1="65" y1="70" x2="45" y2="68" stroke="#333" stroke-width="1.5"/>
+  <line x1="65" y1="80" x2="45" y2="82" stroke="#333" stroke-width="1.5"/>
+  <line x1="135" y1="70" x2="155" y2="68" stroke="#333" stroke-width="1.5"/>
+  <line x1="135" y1="80" x2="155" y2="82" stroke="#333" stroke-width="1.5"/>
+
+  <!-- Cat legs -->
+  <ellipse cx="75" cy="165" rx="8" ry="20" fill="url(#catBodyGradient)" stroke="#333" stroke-width="2"/>
+  <ellipse cx="95" cy="165" rx="8" ry="20" fill="url(#catBodyGradient)" stroke="#333" stroke-width="2"/>
+  <ellipse cx="105" cy="165" rx="8" ry="20" fill="url(#catBodyGradient)" stroke="#333" stroke-width="2"/>
+  <ellipse cx="125" cy="165" rx="8" ry="20" fill="url(#catBodyGradient)" stroke="#333" stroke-width="2"/>
+
+  <!-- Cat paws -->
+  <circle cx="75" cy="180" r="6" fill="#333"/>
+  <circle cx="95" cy="180" r="6" fill="#333"/>
+  <circle cx="105" cy="180" r="6" fill="#333"/>
+  <circle cx="125" cy="180" r="6" fill="#333"/>
+
+  <!-- Cat tail -->
+  <path d="M 145 120 Q 170 100 165 75 Q 160 60 150 65"
+        stroke="url(#catBodyGradient)" stroke-width="12" fill="none" stroke-linecap="round"/>
+
+  <!-- Tail stripes -->
+  <circle cx="155" cy="95" r="3" fill="#cc5500"/>
+  <circle cx="160" cy="80" r="3" fill="#cc5500"/>
+  <circle cx="152" cy="110" r="3" fill="#cc5500"/>
+
+  <!-- Body stripes -->
+  <ellipse cx="85" cy="100" rx="3" ry="8" fill="#cc5500" transform="rotate(-15 85 100)"/>
+  <ellipse cx="100" cy="95" rx="3" ry="8" fill="#cc5500"/>
+  <ellipse cx="115" cy="100" rx="3" ry="8" fill="#cc5500" transform="rotate(15 115 100)"/>
+</svg>
